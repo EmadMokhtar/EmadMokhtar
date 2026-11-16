@@ -112,11 +112,11 @@ I'm **Emad** — a Staff Software Engineer who builds **multi-agent AI systems**
 ## 📝 From the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [How I beat AI news overload in a five-minute chat](https://blog.emadmokhtar.com/how-i-beat-ai-news-overload-in-a-five-minute-chat/)
 - [I stopped waiting for “one more weekend” to clean my notes](https://blog.emadmokhtar.com/i-stopped-waiting-for-one-more-weekend-to-clean-my-notes/)
 - [How I built PyFr with a plan, a writer, and a reviewer](https://blog.emadmokhtar.com/how-i-built-pyfr-with-a-plan-a-writer-and-a-reviewer/)
 - [🧩 PyFr glues packages into a service](https://blog.emadmokhtar.com/pyfr-glues-packages-into-a-service/)
-- [Nobody Is Calibrated About AI](https://blog.emadmokhtar.com/nobody-is-calibrated-about-ai/)
-- [Agent Skills Need Tests, Not Vibes](https://blog.emadmokhtar.com/agent-skills-need-tests-not-vibes/)<!-- BLOG-POST-LIST:END -->
+- [Nobody Is Calibrated About AI](https://blog.emadmokhtar.com/nobody-is-calibrated-about-ai/)<!-- BLOG-POST-LIST:END -->
 
 🎙️ I also host the **TechSpresso** podcast — short shots of tech, engineering, and AI.
 
